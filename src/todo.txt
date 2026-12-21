@@ -4,7 +4,3 @@ Create a to-do list for remaining features
 Fix any visible UI or layout issues
 Test navigation and routing across pages
 Add or improve responsive styles
-Validate form inputs and error handling
-Run the application and check for console errors
-Write or update documentation
-Run final tests and prepare the project for submission
